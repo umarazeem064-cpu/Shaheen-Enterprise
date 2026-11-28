@@ -1,0 +1,6 @@
+{
+  "name": "Shaheen Enterprise (Pvt.) Ltd — Solar Energy Pakistan",
+  "description": "Pioneer solar engineering and equipment supplier in Karachi, Pakistan. Residential hybrid, commercial on-grid, net metering, and nationwide delivery of Tier-1 solar panels, inverters, and lithium batteries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
